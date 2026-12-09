@@ -34,5 +34,6 @@
 
 - **Repo:** https://github.com/udinudin893/u-bigdih-out-of-office-one-liner-showdown-a2352500
 - **Branch:** master
-- **Initial entry commit SHA:** (filled below after push)
+- **Initial entry commit SHA:** 9801af6f107ca2c97f01d31517c7896124fc7b9c
+- **Note:** this SHA was recorded in a follow-up commit; the repo HEAD at preparation time is the current entry commit (see builder report).
 - **Files committed:** main.py, README.md, LICENSE, BUILD-BRIEF.md, SUBMISSION.md
